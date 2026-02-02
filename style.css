@@ -71,7 +71,6 @@
     align-items: center;
     flex-direction: column;
     gap: 25px;
-    text-align: left;
     position: relative;
 }
 .d1fl::before{
@@ -184,16 +183,55 @@
 }
 
 .s1{
-    width: 25%;
-    height: 550px;
     background-image: url("assets/stories/desktop/mountains.jpg");
-    background-size: cover;
-    background-position: center;
-    color: white;
-    position: relative;
-    box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.4);
 }
-.s1::before{
+.s2{
+    background-image: url("assets/stories/desktop/cityscapes.jpg");
+}
+.s3{
+    background-image: url("assets/stories/desktop/18-days-voyage.jpg");
+}
+.s4{
+    background-image: url("assets/stories/desktop/architecturals.jpg");
+}
+.s5{
+    background-image: url("assets/stories/desktop/world-tour.jpg");
+}
+.s6{
+    background-image: url("assets/stories/desktop/unforeseen-corners.jpg");
+}
+.s7{
+    background-image: url("assets/stories/desktop/king-on-africa.jpg");
+}
+.s8{
+    background-image: url("assets/stories/desktop/trip-to-nowhere.jpg");
+}
+
+.s9{
+    background-image: url("assets/stories/desktop/rage-of-the-sea.jpg");
+}
+.s10{
+    background-image: url("assets/stories/desktop/running-free.jpg");
+}
+.s11{
+    background-image: url("assets/stories/desktop/behind-the-waves.jpg");
+}
+.s12{
+    background-image: url("assets/stories/desktop/calm-waters.jpg");
+}
+.s13{
+    background-image: url("assets/stories/desktop/milky-way.jpg");
+}
+.s14{
+    background-image: url("assets/stories/desktop/dark-forest.jpg");
+}
+.s15{
+    background-image: url("assets/stories/desktop/somwarpet.jpg");
+}
+.s16{
+    background-image: url("assets/stories/desktop/land-of-dreams.jpg");
+}
+.s::before{
     content: "";
     height: 1px;
     width: 75%;
@@ -202,70 +240,27 @@
     bottom: 70px;
     left: 12.5%;
 }
-.s2{
-    width: 25%;
-    height: 550px;
-    background-image: url("assets/stories/desktop/cityscapes.jpg");
-    background-size: cover;
-    background-position: center;
-    color: white;
-    position: relative;
-    box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.3);
-}
-.s2::before{
+.s:hover::after{
     content: "";
-    height: 1px;
-    width: 75%;
-    background-color: #767173;
+    height: 5px;
+    width: 100%;
+    background-image: linear-gradient(0.6deg, #FFC593 0%, #BC7198 43.29%, #5A77FF 83.33%);
     position: absolute;
-    bottom: 70px;
-    left: 12.5%;
+    bottom: -5px;
 }
-.s3{
-    width: 25%;
-    height: 550px;
-    background-image: url("assets/stories/desktop/18-days-voyage.jpg");
-    background-size: cover;
-    background-position: center;
-    color: white;
-    position: relative;
-    box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.3);
-}
-.s3::before{
-    content: "";
-    height: 1px;
-    width: 75%;
-    background-color: #404040;
-    position: absolute;
-    bottom: 70px;
-    left: 12.5%;
-}
-.s4{
-    width: 25%;
-    height: 550px;
-    background-image: url("assets/stories/desktop/architecturals.jpg");
-    background-size: cover;
-    background-position: center;
-    color: white;
-    position: relative;
-    box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.3);
-}
-.s4::before{
-    content: "";
-    height: 1px;
-    width: 75%;
-    background-color: #758991;
-    position: absolute;
-    bottom: 70px;
-    left: 12.5%;
-}
-
 .s{
     transition: 0.3s;
     cursor: pointer;
+    width: 25%;
+    height: 550px;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    position: relative;
+    box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.3);
 }
 .s:hover{
-    transform: translateY(-30px);
+    transform: translateY(-20px);
 }
 .textslists{
     position: absolute;
@@ -405,7 +400,134 @@
     flex-direction: column;
     justify-content: space-between;
     height: 100%;
+    align-items: end;
 }
 .right p{
     opacity: 0.6;
+}
+
+
+
+/* STORIES PAGE */
+
+.entry{
+    background-image: url("assets/stories/desktop/moon-of-appalacia.jpg");
+    background-size: cover;
+    background-size: cover;
+    width: 100%;
+    height: 686px;
+    padding-top: 150px;
+    padding-left: 200px;
+    color: white;
+}
+
+.entry h3{
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.entry h1{
+    font-size: 45px;
+    line-height: 1;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.entry p{
+    color: #A9B1B8;
+    font-size: 15px;
+    line-height: 1.5;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.entry span{
+    color: white;
+    margin-left: 5px;
+}
+
+
+/* features */
+
+.features-entry{
+    width: 100%;
+    height: auto;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+.d1fl-ftr{
+    background-color: black;
+    height: auto;
+    width: 98vh;
+    gap: 25px;
+    text-align: left;
+    position: relative;
+    padding-left: 170px;
+    padding-top: 210px;
+}
+.d1fl-ftr::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    height: 150px;
+    width: 6px;
+    background-image: linear-gradient(0.6deg, #FFC593 0%, #BC7198 43.29%, #5A77FF 83.33%);
+}
+.d1fl-ftr h1{
+    letter-spacing: 5px;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.d1fl-ftr p{
+    opacity: 0.6;
+    line-height: 1.5;
+}
+.d1fr-ftr{
+    width: 130vh;
+    margin: 0;
+}
+
+.einfox{
+    height: 300px;
+    padding-top: 200px;
+}
+
+.info2x img{
+    margin-top: 0;
+    margin-bottom: 30px;
+    height: 80px;
+    width: 80px;
+}
+
+/* BANNER */
+
+.banner{
+    width: 100%;
+    height: 300px;
+    background-image: url("assets/shared/desktop/bg-beta.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 15.5%;
+    padding-right: 15.5%;
+    color: white;
+}
+
+.banner h1{
+    font-size: 45px;
+    letter-spacing: 5px;
+    box-shadow: instet 0px 0px 0px 1000px rgba(0, 0, 0, 1);
+}
+
+.banner::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    height: 300px;
+    width: 6px;
+    background-image: linear-gradient(0.6deg, #FFC593 0%, #BC7198 43.29%, #5A77FF 83.33%);
 }
