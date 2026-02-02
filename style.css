@@ -8,526 +8,835 @@
 
 /* header */
 
-.header{
-    background-color: white;
-    width: 100%;
-    height: 70px;
-    display: flex;
-    justify-content: space-between;
+.header {
+  background-color: white;
+  width: 100%;
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 18%;
+  padding-right: 18%;
+}
+.logo {
+  cursor: pointer;
+}
+.other-pages {
+  display: flex;
+  justify-content: space-between;
+  width: 300px;
+}
+.other-pages p {
+  font-size: 14px;
+  font-weight: 550;
+  cursor: pointer;
+  letter-spacing: 2px;
+  transition: 0.2s;
+}
+.other-pages p:hover {
+  color: lightgray;
+}
+.gaib {
+  background-color: black;
+  color: white;
+  height: 40px;
+  width: 150px;
+  border: none;
+  font-weight: bold;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.gaib:hover {
+  background-color: lightgray;
+  color: black;
+}
+
+/* first div */
+
+.first {
+  width: 100%;
+  height: auto;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+}
+.d1fl {
+  background-color: black;
+  height: auto;
+  width: 96vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 25px;
+  position: relative;
+}
+.d1fl::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  height: 300px;
+  width: 6px;
+  background-image: linear-gradient(
+    0.6deg,
+    #ffc593 0%,
+    #bc7198 43.29%,
+    #5a77ff 83.33%
+  );
+}
+.d1fl h1 {
+  letter-spacing: 5px;
+  font-size: 40px;
+}
+.d1fl p {
+  opacity: 0.6;
+  line-height: 1.5;
+}
+.gaip {
+  font-weight: bold;
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+.gaip img {
+  margin-left: 20px;
+}
+.gaip:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+.d1fr {
+  width: 130vh;
+  margin: 0;
+}
+
+/* second div */
+
+.second {
+  width: 100%;
+  height: auto;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+}
+.d2fr {
+  color: black;
+  height: auto;
+  width: 96vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 25px;
+  text-align: left;
+  position: relative;
+}
+.d2fr h1 {
+  letter-spacing: 5px;
+  font-size: 40px;
+}
+.d2fr p {
+  opacity: 0.6;
+  line-height: 1.5;
+}
+.d2fl {
+  width: 130vh;
+  margin: 0;
+}
+
+/* third div */
+
+.third {
+  width: 100%;
+  height: auto;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+}
+.d3fl {
+  color: black;
+  height: auto;
+  width: 96vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 25px;
+  text-align: left;
+  position: relative;
+}
+.d3fl h1 {
+  letter-spacing: 5px;
+  font-size: 40px;
+}
+.d3fl p {
+  opacity: 0.6;
+  line-height: 1.5;
+}
+.d3fr {
+  width: 130vh;
+  margin: 0;
+}
+
+/* stories list */
+
+.stories-list {
+  width: 100%;
+  height: auto;
+  display: flex;
+}
+
+.s1 {
+  background-image: url("assets/stories/desktop/mountains.jpg");
+}
+.s2 {
+  background-image: url("assets/stories/desktop/cityscapes.jpg");
+}
+.s3 {
+  background-image: url("assets/stories/desktop/18-days-voyage.jpg");
+}
+.s4 {
+  background-image: url("assets/stories/desktop/architecturals.jpg");
+}
+.s5 {
+  background-image: url("assets/stories/desktop/world-tour.jpg");
+}
+.s6 {
+  background-image: url("assets/stories/desktop/unforeseen-corners.jpg");
+}
+.s7 {
+  background-image: url("assets/stories/desktop/king-on-africa.jpg");
+}
+.s8 {
+  background-image: url("assets/stories/desktop/trip-to-nowhere.jpg");
+}
+
+.s9 {
+  background-image: url("assets/stories/desktop/rage-of-the-sea.jpg");
+}
+.s10 {
+  background-image: url("assets/stories/desktop/running-free.jpg");
+}
+.s11 {
+  background-image: url("assets/stories/desktop/behind-the-waves.jpg");
+}
+.s12 {
+  background-image: url("assets/stories/desktop/calm-waters.jpg");
+}
+.s13 {
+  background-image: url("assets/stories/desktop/milky-way.jpg");
+}
+.s14 {
+  background-image: url("assets/stories/desktop/dark-forest.jpg");
+}
+.s15 {
+  background-image: url("assets/stories/desktop/somwarpet.jpg");
+}
+.s16 {
+  background-image: url("assets/stories/desktop/land-of-dreams.jpg");
+}
+.s::before {
+  content: "";
+  height: 1px;
+  width: 75%;
+  background-color: #475a63;
+  position: absolute;
+  bottom: 70px;
+  left: 12.5%;
+}
+.s:hover::after {
+  content: "";
+  height: 5px;
+  width: 100%;
+  background-image: linear-gradient(
+    0.6deg,
+    #ffc593 0%,
+    #bc7198 43.29%,
+    #5a77ff 83.33%
+  );
+  position: absolute;
+  bottom: -5px;
+}
+.s {
+  transition: 0.3s;
+  cursor: pointer;
+  width: 25%;
+  height: 550px;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  position: relative;
+  box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.3);
+}
+.s:hover {
+  transform: translateY(-20px);
+}
+.textslists {
+  position: absolute;
+  bottom: 30px;
+  left: 12.5%;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.info h2 {
+  font-size: 18px;
+}
+
+.info p {
+  font-size: 14px;
+}
+
+/* einfo */
+.einfo {
+  width: 100%;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 50px;
+}
+
+.einfo p {
+  opacity: 0.6;
+}
+
+.einfo img {
+  height: 80px;
+  width: 80px;
+}
+
+.info1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 300px;
+}
+.info1 img {
+  margin-bottom: 30px;
+}
+.info1 h3 {
+  margin-bottom: 30px;
+}
+
+.info2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 300px;
+}
+.info2 img {
+  margin-top: 20px;
+  margin-bottom: 50px;
+  height: 40px;
+  width: 80px;
+}
+.info2 h3 {
+  margin-bottom: 30px;
+}
+
+.info3 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 300px;
+}
+
+.info3 img {
+  margin-bottom: 30px;
+}
+.info3 h3 {
+  margin-bottom: 30px;
+}
+
+/* footer */
+
+.footer {
+  background-color: black;
+  color: white;
+  width: 100%;
+  height: 250px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  padding-left: 260px;
+  padding-right: 260px;
+}
+.socials {
+  display: flex;
+  gap: 20px;
+}
+.lleft {
+  display: flex;
+  flex-direction: row;
+  gap: 100px;
+  height: 100%;
+}
+.left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.left .logo {
+  width: 200px;
+  height: 20px;
+}
+.pages-list {
+  background-color: black;
+  color: white;
+  font-weight: 600;
+  letter-spacing: 2px;
+  cursor: pointer;
+  font-size: 14px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.pages-list p {
+  transition: 0.2s;
+}
+.pages-list p:hover {
+  color: hsl(0, 0%, 36%);
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  align-items: end;
+}
+.right p {
+  opacity: 0.6;
+}
+
+/* STORIES PAGE */
+
+.entry {
+  background-image: url("assets/stories/desktop/moon-of-appalacia.jpg");
+  background-size: cover;
+  background-size: cover;
+  width: 100%;
+  height: 686px;
+  padding-top: 150px;
+  padding-left: 200px;
+  color: white;
+}
+
+.entry h3 {
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.entry h1 {
+  font-size: 45px;
+  line-height: 1;
+  letter-spacing: 5px;
+  margin-bottom: 20px;
+}
+
+.entry p {
+  color: #a9b1b8;
+  font-size: 15px;
+  line-height: 1.5;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.entry span {
+  color: white;
+  margin-left: 5px;
+}
+
+/* features */
+
+.features-entry {
+  width: 100%;
+  height: auto;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+}
+.d1fl-ftr {
+  background-color: black;
+  height: auto;
+  width: 98vh;
+  gap: 25px;
+  text-align: left;
+  position: relative;
+  padding-left: 170px;
+  padding-top: 210px;
+}
+.d1fl-ftr::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  height: 150px;
+  width: 6px;
+  background-image: linear-gradient(
+    0.6deg,
+    #ffc593 0%,
+    #bc7198 43.29%,
+    #5a77ff 83.33%
+  );
+}
+.d1fl-ftr h1 {
+  letter-spacing: 5px;
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+.d1fl-ftr p {
+  opacity: 0.6;
+  line-height: 1.5;
+}
+.d1fr-ftr {
+  width: 130vh;
+  margin: 0;
+}
+
+.einfox {
+  height: 300px;
+  padding-top: 200px;
+}
+
+.info2x img {
+  margin-top: 0;
+  margin-bottom: 30px;
+  height: 80px;
+  width: 80px;
+}
+
+/* BANNER */
+
+.banner {
+  width: 100%;
+  height: 300px;
+  background-image: url("assets/shared/desktop/bg-beta.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 15.5%;
+  padding-right: 15.5%;
+  color: white;
+
+}
+
+.banner h1 {
+  font-size: 45px;
+  letter-spacing: 5px;
+  box-shadow: instet 0px 0px 0px 1000px rgba(0, 0, 0, 1);
+}
+
+.banner::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  height: 300px;
+  width: 6px;
+  background-image: linear-gradient(
+    0.6deg,
+    #ffc593 0%,
+    #bc7198 43.29%,
+    #5a77ff 83.33%
+  );
+}
+
+.pricing-entry{
+  margin-bottom: 67px;    
+}
+
+/* SLIDER */
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 65px;
+  height: 30px;
+  align-self: center;
+
+}
+
+.switch-div{
+    display: inline-flex;
+    gap: 30px;
+    transform: translateX(-85px);
     align-items: center;
-    padding-left: 18%;
-    padding-right: 18%;
 }
-.logo{
-    cursor: pointer;
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
 }
-.other-pages{
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 23px;
+  width: 23px;
+  left: 4px;
+  bottom: 4px;
+  background-color: black;
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+}
+
+input:checked + .slider {
+  background-color: black;
+}
+
+input:checked + .slider:before {
+  -webkit-transform: translateX(33px);
+  -ms-transform: translateX(33px);
+  transform: translateX(33px);
+  background-color: white;
+}
+
+.slider.round {
+  border-radius: 34px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+}
+
+.switch-txt{
+    opacity: 0.6;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* SUBSCRIPTION */
+
+.subscription{
     display: flex;
-    justify-content: space-between;
-    width: 300px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
 }
-.other-pages p{
-    font-size: 14px;
-    font-weight: 550;
-    cursor: pointer;
-    letter-spacing: 2px;
-    transition: 0.2s;
+
+.subscriptions{
+    display: flex;
+    margin-top: 80px;
+    margin-bottom: 100px;
+    align-items: center;
+    gap: 50px;
 }
-.other-pages p:hover{
-    color: lightgray;
+
+.subscriptions .small{
+    height: 450px;
+    width: 370px;
+    background-color: #F5F5F5;
+    padding: 40px;
+    text-align: center;   
 }
-.gaib{
+
+.subscriptions .small p{
+    opacity: 0.6;
+    margin-bottom: 30px;
+}
+
+.subscriptions .small h1{
+    margin-bottom: 30px;
+}
+
+.subscriptions .small span{
+    font-size: 40px;
+    font-weight: bold;
+    letter-spacing: 5px;
+}
+
+.subscriptions .small button{
+    margin-top: 40px;
     background-color: black;
     color: white;
-    height: 40px;
-    width: 150px;
+    height: 50px;
+    width: 250px;
     border: none;
     font-weight: bold;
     letter-spacing: 2px;
     cursor: pointer;
     transition: 0.2s;
 }
-.gaib:hover{
-    background-color: lightgray;
-    color: black;
+
+.subscriptions .small button:hover {
+  background-color: lightgray;
+  color: black;
 }
 
 
-/* first div */
 
-.first{
-    width: 100%;
-    height: auto;
-    color: white;
-    display: flex;
-    justify-content: space-between;
-}
-.d1fl{
+.subscriptions .big{
+    height: 500px;
+    width: 370px;
     background-color: black;
-    height: auto;
-    width: 96vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    gap: 25px;
-    position: relative;
+    color: white;
+    padding: 40px;
+    padding-top: 80px;
+    text-align: center;  
+    position: relative; 
 }
-.d1fl::before{
-    content: "";
-    position: absolute;
-    left: 0;
-    height: 300px;
-    width: 6px;
-    background-image: linear-gradient(0.6deg, #FFC593 0%, #BC7198 43.29%, #5A77FF 83.33%);
+
+.subscription .big::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 6px;
+  width: 100%;
+  background-image: linear-gradient(
+    0.6deg,
+    #ffc593 0%,
+    #bc7198 43.29%,
+    #5a77ff 83.33%
+  );
 }
-.d1fl h1{
-    letter-spacing: 5px;
-    font-size: 40px;
-}
-.d1fl p{
+
+.subscriptions .big p{
     opacity: 0.6;
-    line-height: 1.5;
+    margin-bottom: 30px;
 }
-.gaip{
+
+.subscriptions .big h1{
+    margin-bottom: 30px;
+}
+
+.subscriptions .big span{
+    font-size: 40px;
     font-weight: bold;
-    font-size: 14px;
+    letter-spacing: 5px;
+}
+
+.subscriptions .big button{
+    margin-top: 40px;
+    background-color: white;
+    color: black;
+    height: 50px;
+    width: 250px;
+    border: none;
+    font-weight: bold;
     letter-spacing: 2px;
-}
-.gaip img{
-    margin-left: 20px;
-}
-.gaip:hover{
-    text-decoration: underline;
     cursor: pointer;
-}
-.d1fr{
-    width: 130vh;
-    margin: 0;
+    transition: 0.2s;
 }
 
-/* second div */
-
-.second{
-    width: 100%;
-    height: auto;
-    color: white;
-    display: flex;
-    justify-content: space-between;
+.subscriptions .big button:hover {
+  background-color: lightgray;
+  color: black;
 }
-.d2fr{
-    color: black;
-    height: auto;
-    width: 96vh;
+
+
+/* COMPARE */
+
+.compare{
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
-    flex-direction: column;
-    gap: 25px;
-    text-align: left;
+}
+
+.compare h1{
+    font-size: 50px;
+    margin-bottom: 50px;
+}
+
+.compare-container{
+    height: 80vh;
+    width: auto;
+    padding: 40px;
+    margin-bottom: 200px;
+    display: flex;
+    flex-direction: row;
     position: relative;
 }
-.d2fr h1{
-    letter-spacing: 5px;
-    font-size: 40px;
-}
-.d2fr p{
-    opacity: 0.6;
-    line-height: 1.5;
-}
-.d2fl{
-    width: 130vh;
-    margin: 0;
-}
 
-/* third div */
-
-.third{
-    width: 100%;
-    height: auto;
-    color: white;
-    display: flex;
-    justify-content: space-between;
-}
-.d3fl{
-    color: black;
-    height: auto;
-    width: 96vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    gap: 25px;
-    text-align: left;
-    position: relative;
-}
-.d3fl h1{
-    letter-spacing: 5px;
-    font-size: 40px;
-}
-.d3fl p{
-    opacity: 0.6;
-    line-height: 1.5;
-}
-.d3fr{
-    width: 130vh;
-    margin: 0;
-}
-
-/* stories list */
-
-.stories-list{
-    width: 100%;
-    height: auto;
-    display: flex;
-}
-
-.s1{
-    background-image: url("assets/stories/desktop/mountains.jpg");
-}
-.s2{
-    background-image: url("assets/stories/desktop/cityscapes.jpg");
-}
-.s3{
-    background-image: url("assets/stories/desktop/18-days-voyage.jpg");
-}
-.s4{
-    background-image: url("assets/stories/desktop/architecturals.jpg");
-}
-.s5{
-    background-image: url("assets/stories/desktop/world-tour.jpg");
-}
-.s6{
-    background-image: url("assets/stories/desktop/unforeseen-corners.jpg");
-}
-.s7{
-    background-image: url("assets/stories/desktop/king-on-africa.jpg");
-}
-.s8{
-    background-image: url("assets/stories/desktop/trip-to-nowhere.jpg");
-}
-
-.s9{
-    background-image: url("assets/stories/desktop/rage-of-the-sea.jpg");
-}
-.s10{
-    background-image: url("assets/stories/desktop/running-free.jpg");
-}
-.s11{
-    background-image: url("assets/stories/desktop/behind-the-waves.jpg");
-}
-.s12{
-    background-image: url("assets/stories/desktop/calm-waters.jpg");
-}
-.s13{
-    background-image: url("assets/stories/desktop/milky-way.jpg");
-}
-.s14{
-    background-image: url("assets/stories/desktop/dark-forest.jpg");
-}
-.s15{
-    background-image: url("assets/stories/desktop/somwarpet.jpg");
-}
-.s16{
-    background-image: url("assets/stories/desktop/land-of-dreams.jpg");
-}
-.s::before{
+.compare-container::before{
     content: "";
     height: 1px;
-    width: 75%;
-    background-color: #475A63;
+    width: 95%;
+    background-color: black;
     position: absolute;
-    bottom: 70px;
-    left: 12.5%;
+    left: .5%;
+    top: 14%;
 }
-.s:hover::after{
-    content: "";
-    height: 5px;
-    width: 100%;
-    background-image: linear-gradient(0.6deg, #FFC593 0%, #BC7198 43.29%, #5A77FF 83.33%);
-    position: absolute;
-    bottom: -5px;
-}
-.s{
-    transition: 0.3s;
-    cursor: pointer;
-    width: 25%;
-    height: 550px;
-    background-size: cover;
-    background-position: center;
-    color: white;
-    position: relative;
-    box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.3);
-}
-.s:hover{
-    transform: translateY(-20px);
-}
-.textslists{
-    position: absolute;
-    bottom: 30px;
-    left: 12.5%;
+
+.features{
     display: flex;
     flex-direction: column;
-    gap: 40px;
-}
-
-.info h2{
-    font-size: 18px;
-}
-
-.info p{
-    font-size: 14px;
-}
-
-/* einfo */
-.einfo{
-    width: 100%;
-    height: 500px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
     gap: 50px;
 }
 
-.einfo p{
-    opacity: 0.6;
-}
-
-.einfo img{
-    height: 80px;
-    width: 80px;
-}
-
-.info1{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    height: 300px;
-}
-.info1 img{
-    margin-bottom: 30px;
-}
-.info1 h3{
-    margin-bottom: 30px;
-}
-
-.info2{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    height: 300px;
-}
-.info2 img{
-    margin-top: 20px;
-    margin-bottom: 50px;
-    height: 40px;
-    width: 80px;
-}
-.info2 h3{
-    margin-bottom: 30px;
-}
-
-.info3{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    height: 300px;
-}
-
-.info3 img{
-    margin-bottom: 30px;
-}
-.info3 h3{
-    margin-bottom: 30px;
-}
-
-/* footer */
-
-.footer{
-    background-color: black;
-    color: white;
-    width: 100%;
-    height: 250px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding-top: 60px;
-    padding-bottom: 60px;
-    padding-left: 260px;
-    padding-right: 260px;
-}
-.socials{
-    display: flex;
-    gap: 20px;
-}
-.lleft{
-    display: flex;
-    flex-direction: row;
-    gap: 100px;
-    height: 100%;
-}
-.left{
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-}
-.left .logo{
-    width: 200px;
-    height: 20px;
-}
-.pages-list{
-    background-color: black;
-    color: white;
+.features h4{
+    font-size: 15px;
     font-weight: 600;
     letter-spacing: 2px;
-    cursor: pointer;
-    font-size: 14px;
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-}
-.pages-list p{
-    transition: 0.2s;
-}
-.pages-list p:hover{
-    color: hsl(0, 0%, 36%);
-}
-
-.right{
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    height: 100%;
-    align-items: end;
-}
-.right p{
-    opacity: 0.6;
-}
-
-
-
-/* STORIES PAGE */
-
-.entry{
-    background-image: url("assets/stories/desktop/moon-of-appalacia.jpg");
-    background-size: cover;
-    background-size: cover;
-    width: 100%;
-    height: 686px;
-    padding-top: 150px;
-    padding-left: 200px;
-    color: white;
-}
-
-.entry h3{
-    font-size: 14px;
-    letter-spacing: 2px;
-    margin-bottom: 20px;
-}
-
-.entry h1{
-    font-size: 45px;
-    line-height: 1;
-    letter-spacing: 5px;
-    margin-bottom: 20px;
-}
-
-.entry p{
-    color: #A9B1B8;
-    font-size: 15px;
-    line-height: 1.5;
-    font-weight: bold;
-    margin-bottom: 20px;
-}
-
-.entry span{
-    color: white;
-    margin-left: 5px;
-}
-
-
-/* features */
-
-.features-entry{
-    width: 100%;
-    height: auto;
-    color: white;
-    display: flex;
-    justify-content: space-between;
-}
-.d1fl-ftr{
-    background-color: black;
-    height: auto;
-    width: 98vh;
-    gap: 25px;
-    text-align: left;
     position: relative;
-    padding-left: 170px;
-    padding-top: 210px;
 }
-.d1fl-ftr::before{
+
+.features h4::before{
     content: "";
+    height: 1px;
+    width: 305%;
+    background-color: lightgray;
     position: absolute;
-    left: 0;
-    height: 150px;
-    width: 6px;
-    background-image: linear-gradient(0.6deg, #FFC593 0%, #BC7198 43.29%, #5A77FF 83.33%);
-}
-.d1fl-ftr h1{
-    letter-spacing: 5px;
-    font-size: 40px;
-    margin-bottom: 20px;
-}
-.d1fl-ftr p{
-    opacity: 0.6;
-    line-height: 1.5;
-}
-.d1fr-ftr{
-    width: 130vh;
-    margin: 0;
+    left: -15%;
+    bottom: -125%;
+    z-index: -1;
 }
 
-.einfox{
-    height: 300px;
-    padding-top: 200px;
-}
-
-.info2x img{
-    margin-top: 0;
-    margin-bottom: 30px;
-    height: 80px;
-    width: 80px;
-}
-
-/* BANNER */
-
-.banner{
-    width: 100%;
-    height: 300px;
-    background-image: url("assets/shared/desktop/bg-beta.jpg");
-    background-size: cover;
-    background-repeat: no-repeat;
+.rating{
     display: flex;
-    justify-content: space-between;
+    flex-direction: column;
+    gap: 50px;
+    margin-right: 50px;
     align-items: center;
-    padding-left: 15.5%;
-    padding-right: 15.5%;
-    color: white;
 }
 
-.banner h1{
-    font-size: 45px;
-    letter-spacing: 5px;
-    box-shadow: instet 0px 0px 0px 1000px rgba(0, 0, 0, 1);
+.rating2{
+    margin-top: 10px;
 }
 
-.banner::before{
-    content: "";
-    position: absolute;
-    left: 0;
-    height: 300px;
-    width: 6px;
-    background-image: linear-gradient(0.6deg, #FFC593 0%, #BC7198 43.29%, #5A77FF 83.33%);
+.rating3{
+    margin-top: 5px;
+}
+
+.rating h4{
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.basic-compare{
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.pro-compare{
+    margin-right: 100px;
+}
+
+.rating img{
+    min-height: 15px;
+    width: 15px;
 }
