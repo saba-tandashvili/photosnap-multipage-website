@@ -1,23 +1,20 @@
-// Mobile Menu Toggle
-const navLinks = document.getElementById('nav-links');
+const home = document.querySelector('.logo');
+const features = document.querySelector('.features');
+const pricing = document.querySelector('.pricing');
+const stories = document.querySelector('.stories');
 
-function toggleMenu() {
-    navLinks.classList.toggle('active');
-}
+stories.addEventListener('click', () => {
+    window.location.href = 'stories.html';
+});
 
-// Pricing Toggle Logic
-const billingToggle = document.getElementById('billing-toggle');
-const monthlyPrices = document.querySelectorAll('.price-monthly');
-const yearlyPrices = document.querySelectorAll('.price-yearly');
+features.addEventListener('click', () => {
+    window.location.href = 'features.html';
+});
 
-if (billingToggle) {
-    billingToggle.addEventListener('change', () => {
-        if (billingToggle.checked) {
-            monthlyPrices.forEach(p => p.style.display = 'none');
-            yearlyPrices.forEach(p => p.style.display = 'block');
-        } else {
-            monthlyPrices.forEach(p => p.style.display = 'block');
-            yearlyPrices.forEach(p => p.style.display = 'none');
-        }
-    });
-}
+pricing.addEventListener('click', () => {
+    window.location.href = 'pricing.html';
+});
+
+home.addEventListener('click', () => {
+    window.location.href = 'index.html';
+});
